@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# AI Models
+*.pt
+*.onnx
+
+# Media
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# OS
+Thumbs.db
+Desktop.ini
